@@ -17,7 +17,7 @@
 - 👨‍💻 **Full-Stack Engineer** with 9+ years of hands-on experience in designing, building, and scaling web applications.
 - 🌍 Currently focused on **high-impact platforms** in FinTech, E-commerce, and Healthcare.
 - 🧠 Passionate about **AI integrations**, performance optimization, and delivering intuitive user experiences.
-- 🛠️ Specialized in modern JavaScript/TypeScript stacks — including **React**, **Node.js**, **GraphQL**, and **cloud-native architectures**.
+- 🛠️ Specialized in modern JavaScript/TypeScript stacks — including **React**, **Node.js**, **GraphQL**, and **cloud-native architectures**
 
 ---
 
