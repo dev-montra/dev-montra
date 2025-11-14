@@ -98,19 +98,3 @@
 ### 🧩 Fun Fact
 
 When I'm not coding, I'm probably exploring new fintech ideas, mentoring juniors, or studying product-led growth strategies.
-
----
-
-### 📈 Recent Focus
-
-- Building AI-powered assistants for financial platforms  
-- Streamlining developer workflows via DevOps automation  
-- Contributing to scalable microservices and event-driven architectures
-
----
-
-### 🌱 Currently Exploring
-
-- Rust for systems programming  
-- Temporal for workflow orchestration  
-- Advanced GraphQL federation patterns
