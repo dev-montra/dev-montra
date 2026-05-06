@@ -7,14 +7,14 @@
 ---
 
 <p align="center">
-  <h2>🚀Senior Full-Stack Engineer | 9+ Years Experience | FinTech • E-commerce • HealthTech</h2>
+  <h2>🚀Senior Full-Stack Engineer | 10+ Years Experience | FinTech • E-commerce • HealthTech</h2>
 </p>
 
 ---
 
 ### 💼 About Me
 
-- 👨‍💻 **Full-Stack Engineer** with 9+ years of hands-on experience in designing, building, and scaling web applications.
+- 👨‍💻 **Full-Stack Engineer** with 10+ years of hands-on experience in designing, building, and scaling web applications.
 - 🌍 Currently focused on **high-impact platforms** in FinTech, E-commerce, and Healthcare.
 - 🧠 Passionate about **AI integrations**, performance optimization, and delivering intuitive user experiences.
 - 🛠️ Specialized in modern JavaScript/TypeScript stacks — including **React**, **Node.js**, **GraphQL**, and **cloud-native architectures**
